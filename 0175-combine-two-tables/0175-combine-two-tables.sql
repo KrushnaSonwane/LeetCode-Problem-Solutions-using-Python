@@ -1,4 +1,8 @@
-# Write your MySQL query statement below
-select a.firstName, a.lastName, b.city, b.state from Person a
-left join Address b
-on a.personId = b.personId
+SELECT 
+    p.firstName,
+    p.lastName,
+    a.city,
+    a.state
+FROM Person p
+LEFT JOIN Address a
+ON p.personId = a.personId
